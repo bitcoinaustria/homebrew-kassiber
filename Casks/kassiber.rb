@@ -1,6 +1,6 @@
 cask "kassiber" do
-  version "0.22.78"
-  sha256 "ba662a95aa2555c30d0b8ccd66de2e56d35dd6deeb3309ac1a1515ad1fa6d3c2"
+  version "1.0.0-alpha.0"
+  sha256 "56a7cb4ddaa0f631c7bf8df8f4376808ec093dbd5ccc21cd7e3244795c6db64f"
 
   url "https://github.com/bitcoinaustria/kassiber/releases/download/v#{version}/kassiber-macos-arm64.dmg"
   name "Kassiber"
