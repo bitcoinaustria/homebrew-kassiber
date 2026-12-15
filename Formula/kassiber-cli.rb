@@ -1,7 +1,7 @@
 class KassiberCli < Formula
   desc "Local-first Bitcoin accounting CLI"
   homepage "https://github.com/bitcoinaustria/kassiber"
-  version "1.0.0-alpha.5"
+  version "1.0.0-alpha.6"
   license "MIT"
 
   on_macos do
@@ -10,14 +10,14 @@ class KassiberCli < Formula
     skip_clean "libexec/Kassiber.app"
     on_arm do
       url "https://github.com/bitcoinaustria/kassiber/releases/download/v#{version}/kassiber-cli-macos-arm64.tar.gz"
-      sha256 "195604cc515a259ad2ff1db450553591c61d741d8e7741773060ed2e36d093c3"
+      sha256 "78dd9f9707e20c2f3387563a0865053ba8201633aa69d381f8274f408fda2229"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/bitcoinaustria/kassiber/releases/download/v#{version}/kassiber-cli-linux-x64.tar.gz"
-      sha256 "f8e8bef12cc16cbc95f86b6b4ea34ad4b6e58733e699e77a20737d0c91210c3b"
+      sha256 "f92b6a26ddd72de1093f24d617f43a3a11e0cd3b95223cba1f990c782dc62eb4"
     end
   end
 
